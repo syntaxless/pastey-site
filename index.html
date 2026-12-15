@@ -15,7 +15,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:980px;margin:0 auto;padding:0 22px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+nav{display:flex;align-items:center;justify-content:center;padding:22px 0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
 .brand img{width:30px;height:30px;border-radius:8px}
 .gh{font-weight:600;font-size:15px;color:var(--dim);text-decoration:none}
@@ -40,7 +40,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .dots i{width:8px;height:8px;border-radius:50%;background:#3a3a3a;transition:background .2s,transform .2s}
 .dots i.on{background:var(--accent);transform:scale(1.25)}
 .hint{color:var(--dim);font-size:14px;margin:0}
-h2{font-size:clamp(28px,5vw,40px);margin:0 0 22px;letter-spacing:-.01em}
+h2{text-wrap:balance;font-size:clamp(28px,5vw,40px);margin:0 0 22px;letter-spacing:-.01em}
 section{padding:36px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
@@ -57,7 +57,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 46px;colo
 footer a{color:var(--dim)}
 </style></head><body>
 <div class="wrap">
-<nav><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ff6a3d"/><path d="M12 9.5v13l11-6.5z" fill="#fff"/></svg>Pastey</a><a class="gh" href="https://github.com/syntaxless/pastey">GitHub</a></nav>
+<nav><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ff6a3d"/><path d="M12 9.5v13l11-6.5z" fill="#fff"/></svg>Pastey</a></nav>
 
 <header class="hero">
 <h1>Your own<br><em>micro media</em> host.</h1>
@@ -89,7 +89,7 @@ footer a{color:var(--dim)}
 </section>
 
 <section id="start">
-<h2 style="text-align:center">Up and running in three steps</h2>
+<h2 style="text-align:center">Up and running<br>in three steps</h2>
 <ol class="steps">
 <li><b>Put it on a PHP host</b><span>Any shared or VPS hosting with PHP 8.1 or newer. No database server, no Docker, no background workers.</span></li>
 <li><b>Run the setup</b><span>Run <code>php lib/setup.php</code> and answer three questions: your site address, a name, and an upload password.</span></li>
