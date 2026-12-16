@@ -74,7 +74,7 @@ footer a{color:var(--dim)}
 <header class="hero">
 <h1>Your own<br><em>micro media</em> host.</h1>
 <p class="lead">Upload files directly from your camera roll or folders and get a short link that unfurls into a player anywhere*</p>
-<a class="btn" href="#start">Get Started</a><a class="btn ghost" href="https://github.com/syntaxless/pastey">View on GitHub</a>
+<a class="btn" href="#start">Set it up</a><a class="btn ghost" href="https://github.com/syntaxless/pastey">View on GitHub</a>
 <p class="fine">*Anywhere that supports link previews, like Discord, Slack, Telegram and X.</p>
 </header>
 
@@ -102,13 +102,16 @@ footer a{color:var(--dim)}
 </section>
 
 <section id="start">
-<h2 style="text-align:center">Up and running<br>in three <span style="color:var(--accent)">easy</span> steps</h2>
+<h2 style="text-align:center">Set it up<br>on your <span style="color:var(--accent)">own</span> host</h2>
+<p class="lead" style="text-align:center;margin-left:auto;margin-right:auto">Pastey is self-hosted, so it takes some technical skill: about 15 minutes on any web host with PHP.</p>
 <ol class="steps">
-<li><b>Put it on a PHP host</b><span>Any shared or VPS hosting with PHP 8.1 or newer. No database server, no Docker, no background workers.</span></li>
-<li><b>Run the setup</b><span>Run <code>php lib/setup.php</code> and answer three questions: your site address, a name, and an upload password.</span></li>
+<li><b>Get a PHP host</b><span>Shared hosting or a VPS with PHP 8.1 or newer, SQLite, and HTTPS on a domain you own. No database server, no Docker, no background workers.</span></li>
+<li><b>Upload it and run setup</b><span>Put the code in your site folder and run <code>php lib/setup.php</code> over SSH (or edit <code>config.php</code> by hand). You choose your site address, a name and an upload password.</span></li>
 <li><b>Open it and upload</b><span>Sign in, drop in a video, and copy the short link.</span></li>
 </ol>
+<p class="note"><a class="btn" href="https://github.com/syntaxless/pastey#install-on-your-own-php-host">Read the setup guide</a></p>
 <div class="card" style="margin-top:14px"><h3>Optional: add the iPhone shortcuts</h3><p>To upload straight from your camera roll, install the two Shortcuts: <a href="https://www.icloud.com/shortcuts/72a75e6a08954bcca669758b80eb7b2c">Pastey (videos)</a> and <a href="https://www.icloud.com/shortcuts/eb846ac8f1754313a39774a1eb304b2e">Pastey Photos</a>. Each of them asks for your own upload address and key. Copy those from your Pastey Settings page and paste them in when prompted.</p></div>
+<div class="card" style="margin-top:14px"><h3>Optional: Mac menu bar app</h3><p>Drop files on the menu bar icon to upload them. A ready-to-run download is coming soon. Until then the source is in the <a href="https://github.com/syntaxless/pastey/tree/main/macos">repository</a> and you can build it yourself.</p></div>
 <p class="note">Full instructions, phone setup and settings are in the <a href="https://github.com/syntaxless/pastey#readme">README</a>.</p>
 </section>
 
