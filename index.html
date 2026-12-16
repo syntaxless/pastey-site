@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pastey — your own micro media host</title>
-<meta name="description" content="Upload a clip, a photo or a sound, get a short link, and paste it anywhere. Pastey is a self-hosted media host for ordinary PHP hosting.">
+<meta name="description" content="Upload a clip, a photo or a sound, get a short link, and paste it anywhere. Pastey runs on your own cheap PHP hosting.">
 <meta property="og:title" content="Pastey — your own micro media host">
 <meta property="og:description" content="Upload a clip, get a short link, paste it into any chat. The link unfurls into a playable video.">
 <meta property="og:type" content="website">
@@ -85,9 +85,9 @@ footer a{color:var(--dim)}
 
 <header class="hero">
 <h1>Your own<br><em>micro media</em> host.</h1>
-<p class="lead">Upload files directly from your camera roll or folders and get a short link that unfurls into a player anywhere*</p>
+<p class="lead">Upload straight from your camera roll or a folder and get a short link. Paste it anywhere and it turns into a player*</p>
 <a class="btn" href="#start">Set it up</a><a class="btn ghost" href="https://github.com/syntaxless/pastey">View on GitHub</a>
-<p class="fine">*Anywhere that supports link previews, like Discord, Slack, Telegram and X.</p>
+<p class="fine">*Anywhere that shows link previews, like Discord, Slack, Telegram and X.</p>
 </header>
 
 <div class="stackwrap">
@@ -104,30 +104,30 @@ footer a{color:var(--dim)}
 <section>
 <h2 style="text-align:center">Small. Quick. <span style="color:var(--accent)">Yours.</span></h2>
 <div class="grid">
-<div class="card"><h3>Share directly from your camera roll</h3><p>Pick a video or photos in Photos, tap Share, and send them to Pastey. The short link lands on your clipboard. Android installs like an app. iPhone uses a small Shortcut.</p></div>
-<div class="card"><h3>Links that unfurl</h3><p>Every clip gets a short link with rich previews, so videos play inline in Discord, Slack, Telegram, X and most forums.</p></div>
-<div class="card"><h3>Converts in your browser</h3><p>iPhone HEVC, WebM, MKV and 4K clips become a standard 1080p MP4 on your own device before they upload. No ffmpeg needed on your server.</p></div>
-<div class="card"><h3>Uploads that don't give up</h3><p>Files go up in small pieces with automatic retries, and interrupted uploads pick up where they stopped.</p></div>
-<div class="card"><h3>Automatic galleries, audio and files</h3><p>Pick several photos and they become one gallery with one link. Audio, PDFs and ZIPs get their own pages too.</p></div>
-<div class="card"><h3>Private where it counts</h3><p>Only you can upload. Anyone with a link can watch. Location data is stripped from photos as they arrive.</p></div>
+<div class="card"><h3>Share right from your camera roll</h3><p>Pick a video or some photos, tap Share, and send them to Pastey. The short link lands on your clipboard. On Android it installs like an app. On iPhone it's a little Shortcut.</p></div>
+<div class="card"><h3>Links that just work</h3><p>Every clip gets a short link, and videos play right in the chat on Discord, Slack, Telegram, X and most forums.</p></div>
+<div class="card"><h3>Converts in your browser</h3><p>iPhone HEVC, WebM, MKV and 4K clips get turned into a regular 1080p MP4 on your own device before uploading. Your server doesn't need ffmpeg.</p></div>
+<div class="card"><h3>Uploads that don't quit</h3><p>Files go up in small pieces and retry on their own. If an upload gets interrupted, it picks up where it left off.</p></div>
+<div class="card"><h3>Galleries, audio and files too</h3><p>Pick a bunch of photos and you get one gallery with one link. Audio, PDFs and ZIPs get their own pages.</p></div>
+<div class="card"><h3>Private where it matters</h3><p>Only you can upload. Anyone with the link can watch. We strip location info from your photos when they arrive.</p></div>
 </div>
 </section>
 
 <section id="start">
 <h2 style="text-align:center">Set it up<br>on your <span style="color:var(--accent)">own</span> host</h2>
-<p class="lead" style="text-align:center;margin-left:auto;margin-right:auto">Pastey is self-hosted, so it takes some technical skill: about 15 minutes on any web host with PHP.</p>
+<p class="lead" style="text-align:center;margin-left:auto;margin-right:auto">Pastey is self-hosted, so you'll need to be a bit techy. It takes about 15 minutes on any web host with PHP.</p>
 <ol class="steps">
-<li><b>Get a PHP host</b><span>Shared hosting or a VPS with PHP 8.1 or newer, SQLite, and HTTPS on a domain you own. No database server, no Docker, no background workers.</span></li>
-<li><b>Upload it and run setup</b><span>Put the code in your site folder and run <code>php lib/setup.php</code> over SSH (or edit <code>config.php</code> by hand). You choose your site address, a name and an upload password.</span></li>
-<li><b>Open it and upload</b><span>Sign in, drop in a video, and copy the short link.</span></li>
+<li><b>Get a PHP host</b><span>Shared hosting or a VPS with PHP 8.1 or newer, SQLite, and HTTPS on a domain you own. No database server, no Docker, no background stuff.</span></li>
+<li><b>Upload it and run setup</b><span>Drop the code in your site folder and run <code>php lib/setup.php</code> over SSH (or edit <code>config.php</code> yourself). Pick a site address, a name and an upload password.</span></li>
+<li><b>Open it and upload</b><span>Sign in, toss in a video, and copy the short link.</span></li>
 </ol>
 <p class="setup-cta"><a class="btn" href="https://github.com/syntaxless/pastey#install-on-your-own-php-host">Read the setup guide</a></p>
 <h3 class="extras-h">Optional extras</h3>
 <div class="extras">
-<div class="extra"><h4>iPhone shortcuts</h4><p>Upload straight from your camera roll. Each one asks for the upload address and key on your Settings page.</p><div class="chips"><a class="chip" href="https://www.icloud.com/shortcuts/72a75e6a08954bcca669758b80eb7b2c">Pastey Videos</a><a class="chip" href="https://www.icloud.com/shortcuts/eb846ac8f1754313a39774a1eb304b2e">Pastey Photos</a></div></div>
-<div class="extra"><h4>Mac menu bar app</h4><p>Drop files on the menu bar icon to get the link on your clipboard.</p><div class="chips"><a class="chip" href="https://github.com/syntaxless/pastey/releases/latest/download/Pastey-notarized.zip">Download for Mac</a></div><p class="small">Mac, notarized. Needs your upload address from Settings. Or <a href="https://github.com/syntaxless/pastey/tree/main/macos">build from source</a>.</p></div>
+<div class="extra"><h4>iPhone shortcuts</h4><p>Upload straight from your camera roll. Each one will ask for the upload address and key from your Settings page.</p><div class="chips"><a class="chip" href="https://www.icloud.com/shortcuts/72a75e6a08954bcca669758b80eb7b2c">Pastey Videos</a><a class="chip" href="https://www.icloud.com/shortcuts/eb846ac8f1754313a39774a1eb304b2e">Pastey Photos</a></div></div>
+<div class="extra"><h4>Mac menu bar app</h4><p>Drop files on the menu bar icon and the link lands on your clipboard.</p><div class="chips"><a class="chip" href="https://github.com/syntaxless/pastey/releases/latest/download/Pastey-notarized.zip">Download for Mac</a></div><p class="small">Notarized for Mac. You'll need your upload address from Settings. Or <a href="https://github.com/syntaxless/pastey/tree/main/macos">build from source</a>.</p></div>
 </div>
-<p class="note">Full instructions, phone setup and settings are in the <a href="https://github.com/syntaxless/pastey#readme">README</a>.</p>
+<p class="note">The full how-to, phone setup and settings are all in the <a href="https://github.com/syntaxless/pastey#readme">README</a>.</p>
 </section>
 
 <footer><span>Pastey is <a href="https://github.com/syntaxless/pastey">open source</a>. Built by <a href="https://itschefff.ltd">itschefff.ltd</a></span></footer>
