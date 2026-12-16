@@ -64,7 +64,19 @@ ol.steps li:before{content:counter(s);position:absolute;left:20px;top:18px;width
 ol.steps b{display:block;font-size:19px}
 ol.steps span{color:var(--dim)}
 code{background:#262626;padding:2px 7px;border-radius:6px;font-size:.9em}
-.note{color:var(--dim);margin-top:18px}
+.note{color:var(--dim);margin-top:28px}
+.setup-cta{margin:22px 0 0;text-align:center}
+.extras-h{margin:40px 0 12px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#7d7a74;text-align:center}
+.extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.extra{border:1px dashed var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.extra h4{margin:0;font-size:17px}
+.extra p{margin:0;color:var(--dim);font-size:15px;line-height:1.45}
+.extra .small{font-size:13px;color:#7d7a74}
+.extra .small a{color:#a8a49c}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid #3a3a3a;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;background:#1b1b1b}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.note{text-align:center}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 46px;color:var(--dim);font-size:15px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
 footer a{color:var(--dim)}
 </style></head><body>
@@ -109,9 +121,12 @@ footer a{color:var(--dim)}
 <li><b>Upload it and run setup</b><span>Put the code in your site folder and run <code>php lib/setup.php</code> over SSH (or edit <code>config.php</code> by hand). You choose your site address, a name and an upload password.</span></li>
 <li><b>Open it and upload</b><span>Sign in, drop in a video, and copy the short link.</span></li>
 </ol>
-<p class="note"><a class="btn" href="https://github.com/syntaxless/pastey#install-on-your-own-php-host">Read the setup guide</a></p>
-<div class="card" style="margin-top:14px"><h3>Optional: add the iPhone shortcuts</h3><p>To upload straight from your camera roll, install the two Shortcuts: <a href="https://www.icloud.com/shortcuts/72a75e6a08954bcca669758b80eb7b2c">Pastey (videos)</a> and <a href="https://www.icloud.com/shortcuts/eb846ac8f1754313a39774a1eb304b2e">Pastey Photos</a>. Each of them asks for your own upload address and key. Copy those from your Pastey Settings page and paste them in when prompted.</p></div>
-<div class="card" style="margin-top:14px"><h3>Optional: Mac menu bar app</h3><p>Drop files on the menu bar icon to upload them and get the link on your clipboard. It needs the upload address from your own Pastey Settings page. The notarized download is coming soon, so the button opens the releases page for now; you can also build it from the <a href="https://github.com/syntaxless/pastey/tree/main/macos">source</a>.</p><p><a class="btn" href="https://github.com/syntaxless/pastey/releases/latest">Download for Mac (menu bar app)</a></p></div>
+<p class="setup-cta"><a class="btn" href="https://github.com/syntaxless/pastey#install-on-your-own-php-host">Read the setup guide</a></p>
+<h3 class="extras-h">Optional extras</h3>
+<div class="extras">
+<div class="extra"><h4>iPhone shortcuts</h4><p>Upload straight from your camera roll. Each one asks for the upload address and key on your Settings page.</p><div class="chips"><a class="chip" href="https://www.icloud.com/shortcuts/72a75e6a08954bcca669758b80eb7b2c">Pastey (videos)</a><a class="chip" href="https://www.icloud.com/shortcuts/eb846ac8f1754313a39774a1eb304b2e">Pastey Photos</a></div></div>
+<div class="extra"><h4>Mac menu bar app</h4><p>Drop files on the menu bar icon to get the link on your clipboard.</p><div class="chips"><a class="chip" href="https://github.com/syntaxless/pastey/releases/latest">Download for Mac</a></div><p class="small">Notarized build coming soon. For now, <a href="https://github.com/syntaxless/pastey/tree/main/macos">build from source</a>.</p></div>
+</div>
 <p class="note">Full instructions, phone setup and settings are in the <a href="https://github.com/syntaxless/pastey#readme">README</a>.</p>
 </section>
 
